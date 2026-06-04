@@ -121,9 +121,35 @@ b2bflow-challenge/
 
 ---
 
+## Troubleshooting
+
+**Erro: `/rest/v1/rest/v1/` duplicado na URL**
+
+Se aparecer um erro `404` com a URL duplicada assim:
+```
+GET https://xxxx.supabase.co/rest/v1/rest/v1/contacts
+```
+
+Verifique se o `SUPABASE_URL` no `.env` está **sem barra no final e sem `/rest/v1`**:
+
+```
+# ❌ Errado
+SUPABASE_URL=https://xxxx.supabase.co/rest/v1/
+
+# ✅ Correto
+SUPABASE_URL=https://xxxx.supabase.co
+```
+
+---
+
 ## Tecnologias
 
 - [Python 3.11+](https://python.org)
 - [Supabase Python SDK](https://github.com/supabase-community/supabase-py)
 - [Z-API REST API](https://developer.z-api.io)
 - [python-dotenv](https://github.com/theskumar/python-dotenv)
+
+## Resultado
+
+![Mensagens recebidas](assets/image_1.jpeg)
+![Mensagens recebidas](assets/image_2.png)
