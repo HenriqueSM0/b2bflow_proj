@@ -37,9 +37,9 @@ CREATE TABLE contacts (
 
 -- Insira contatos de exemplo
 INSERT INTO contacts (name, phone) VALUES
-  ('João Silva',  '5511999990001'),
-  ('Maria Souza', '5511999990002'),
-  ('Pedro Lima',  '5511999990003');
+  ('José Santos',  '5511999990001'),
+  ('Lurdes Valdez', '5511999990002'),
+  ('Henry Camargo',  '5511999990003');
 ```
 
 > O campo `phone` deve estar no formato **DDI + DDD + número** sem espaços ou símbolos (ex.: `5511999990001`).
