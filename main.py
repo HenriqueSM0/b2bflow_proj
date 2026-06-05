@@ -16,7 +16,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-def main():
+def main() :
     logger.info('=== Iniciando envio de mensagens b2bflow ===')
     contacts = get_contacts()
     if not contacts:
@@ -27,24 +27,20 @@ def main():
     success_count = 0
     failure_count = 0
 
-    for contact in contacts:
+    for contact in contacts :
         name = contact.get('name')
         phone = contact.get('phone')
-
-        if not name or not phone:
+        if not name or not phone : 
             logger.warning(f'Contato ignorado por estar com dados incompletos: {contact}')
-            continue
-
-        message = f'Olá {name}, tudo bem com você?'
-
-        ok = send_message(phone, message)
-
-        if ok:
-            logger.info(f'✅ Mensagem enviada para {name} ({phone})')
-            success_count += 1
-        else:
-            logger.error(f'❌ Falha ao enviar para {name} ({phone})')
-            failure_count += 1
+        else :
+            message = f'Olá {name}, tudo bem com você?'
+            ok = send_message(phone, message)
+            if ok:
+                logger.info(f'✅ Mensagem enviada para {name} ({phone})')
+                success_count += 1
+            else:
+                logger.error(f'❌ Falha ao enviar para {name} ({phone})')
+                failure_count += 1
 
     logger.info(f'=== Concluído: {success_count} enviado(s), {failure_count} falha(s) ===')
 
