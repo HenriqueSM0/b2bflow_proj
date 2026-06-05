@@ -30,7 +30,7 @@ No painel do Supabase, acesse **SQL Editor** e execute:
 
 ```sql
 CREATE TABLE contacts (
-  id    BIGSERIAL PRIMARY KEY,
+  id    SERIAL PRIMARY KEY,
   name  TEXT NOT NULL,
   phone TEXT NOT NULL
 );
